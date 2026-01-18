@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Share your generated mock tests with friends and college groups.">
+    <meta name="keywords" content="Share Test, Test ID, Shareable Link, WhatsApp, Telegram, College Forums">
+    <title>Share Test - AI Mock Test Generator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">AI Mock Test</a>
+                <ul class="nav-links">
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="create-test.html">Create Test</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle">☀️</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="share-main">
+        <div class="container">
+            <h1 class="share-title">Share Your Mock Test!</h1>
+            <p class="share-subtitle">Invite your friends to attempt this test.</p>
+
+            <section class="share-details glassmorphism">
+                <h2>Test Details</h2>
+                <p id="share-test-title-display">Test Title: Loading...</p>
+                <p id="share-test-id-display">Test ID: Loading...</p>
+                <p id="share-test-difficulty-display">Difficulty: Loading...</p>
+                <p id="share-test-subject-display">Subject: Loading...</p>
+            </section>
+
+            <section class="share-link-section glassmorphism">
+                <h2>Shareable Link</h2>
+                <div class="share-link-wrapper">
+                    <input type="text" id="share-link-input" value="Generating link..." readonly>
+                    <button class="btn btn-primary" id="copy-link-btn">Copy Link</button>
+                </div>
+                <p class="help-text">Share this link directly with anyone to let them attempt the test.</p>
+            </section>
+
+            <section class="social-share-section glassmorphism">
+                <h2>Share on Social Media</h2>
+                <div class="social-buttons">
+                    <button class="btn btn-primary social-whatsapp"><i class="fab fa-whatsapp"></i> Share on WhatsApp</button>
+                    <button class="btn btn-primary social-telegram"><i class="fab fa-telegram-plane"></i> Share on Telegram</button>
+                    <!-- Add more social media buttons as needed -->
+                </div>
+            </section>
+
+            <div class="share-actions">
+                <a href="dashboard.html" class="btn btn-secondary">Back to Dashboard</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 AI Mock Test Generator. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/share-link.js"></script> <!-- Specific script for share link functionality -->
+    <!-- Font Awesome for social media icons (optional, if using) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</body>
+</html>

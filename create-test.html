@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create new AI-powered mock tests by uploading notes and selecting preferences.">
+    <meta name="keywords" content="Create Test, AI Mock Test, Generate MCQ, Upload Notes, Difficulty, Subject, Topic">
+    <title>Create New Test - AI Mock Test Generator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">AI Mock Test</a>
+                <ul class="nav-links">
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="create-test.html">Create Test</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle">☀️</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="create-test-main">
+        <div class="container">
+            <h1 class="create-test-title">Generate Your Custom Mock Test</h1>
+            <p class="create-test-subtitle">Upload your study material and let AI create a personalized test for you.</p>
+
+            <section class="create-test-form-section glassmorphism">
+                <form id="create-test-form" class="create-test-form">
+                    <div class="form-group">
+                        <label for="upload-notes">Upload Notes & Question Banks:</label>
+                        <input type="file" id="upload-notes" accept=".pdf,.txt,.docx" multiple>
+                        <p class="help-text">Supported formats: PDF, TXT, DOCX. Max file size: 10MB per file.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="difficulty">Select Difficulty:</label>
+                        <select id="difficulty" name="difficulty">
+                            <option value="easy">Easy</option>
+                            <option value="medium" selected>Medium</option>
+                            <option value="hard">Hard</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject:</label>
+                        <input type="text" id="subject" name="subject" placeholder="e.g., Physics, History, Math">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topic">Topic (Optional):</label>
+                        <input type="text" id="topic" name="topic" placeholder="e.g., Electromagnetism, Mughal Empire, Calculus">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="num-questions">Number of Questions:</label>
+                        <input type="number" id="num-questions" name="num-questions" min="5" max="50" value="10">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" id="generate-test-btn">Generate Test</button>
+                    <div id="loading-indicator" class="loading-indicator" style="display: none;">
+                        <div class="spinner"></div>
+                        <p>Generating your test, please wait...</p>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 AI Mock Test Generator. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/create-test.js"></script> <!-- Specific script for create test functionality -->
+</body>
+</html>

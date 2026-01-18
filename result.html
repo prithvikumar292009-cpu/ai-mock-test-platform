@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View your mock test results, score, accuracy, and performance analysis.">
+    <meta name="keywords" content="Test Result, Score, Accuracy, Analytics, Performance, Mock Test">
+    <title>Test Result - AI Mock Test Generator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">AI Mock Test</a>
+                <ul class="nav-links">
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="create-test.html">Create Test</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle">☀️</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="result-main">
+        <div class="container">
+            <h1 id="result-test-title" class="result-title">Test Result</h1>
+            <p id="result-test-info" class="result-subtitle"></p>
+
+            <section class="result-summary glassmorphism">
+                <h2>Summary</h2>
+                <div class="summary-grid">
+                    <div class="summary-item">
+                        <h3>Score</h3>
+                        <p id="score-display">--%</p>
+                    </div>
+                    <div class="summary-item">
+                        <h3>Correct Answers</h3>
+                        <p id="correct-answers-display">--</p>
+                    </div>
+                    <div class="summary-item">
+                        <h3>Wrong Answers</h3>
+                        <p id="wrong-answers-display">--</p>
+                    </div>
+                    <div class="summary-item">
+                        <h3>Accuracy</h3>
+                        <p id="accuracy-display">--%</p>
+                    </div>
+                </div>
+                <div class="summary-actions">
+                    <button class="btn btn-primary" id="download-pdf-btn">Download Result PDF</button>
+                    <a href="dashboard.html" class="btn btn-secondary">Go to Dashboard</a>
+                </div>
+            </section>
+
+            <section class="result-analysis glassmorphism">
+                <h2>Detailed Analysis</h2>
+                <div id="questions-analysis">
+                    <!-- Individual question analysis will be loaded here dynamically -->
+                    <div class="question-result-item">
+                        <h3>Question 1: What is...?</h3>
+                        <p>Your Answer: Option B <span class="wrong">(Wrong)</span></p>
+                        <p>Correct Answer: Option A</p>
+                        <p class="explanation">Explanation: Detailed explanation.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="strength-weakness-summary glassmorphism">
+                <h2>Strength & Weakness Summary</h2>
+                <p id="strength-weakness-text">
+                    Based on your performance, you demonstrated strong understanding in [Simulated Strength Area]
+                    but may need to review [Simulated Weakness Area]. Keep practicing!
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 AI Mock Test Generator. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script> <!-- jsPDF library -->
+    <script src="js/analytics.js"></script> <!-- Specific script for result analytics -->
+    <script src="js/pdf-export.js"></script> <!-- Specific script for PDF export -->
+</body>
+</html>

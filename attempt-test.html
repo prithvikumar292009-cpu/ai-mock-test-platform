@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Attempt a mock test with a timer, question navigation, and mark for review options.">
+    <meta name="keywords" content="Attempt Test, Online Exam, MCQ Test, Timer, Mock Test">
+    <title>Attempt Test - AI Mock Test Generator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">AI Mock Test</a>
+                <ul class="nav-links">
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="create-test.html">Create Test</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle">☀️</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="attempt-test-main">
+        <div class="container">
+            <h1 id="test-title" class="attempt-test-title">Loading Test...</h1>
+            <p id="test-info" class="attempt-test-subtitle"></p>
+
+            <div class="test-container">
+                <div class="question-area glassmorphism">
+                    <div class="test-header">
+                        <div class="timer">Time Left: <span id="time-left">00:00</span></div>
+                        <div class="progress">Question <span id="current-question-num">1</span> of <span id="total-questions">X</span></div>
+                    </div>
+                    
+                    <div id="question-content" class="question-content">
+                        <!-- Question and options will be loaded here dynamically -->
+                        <p class="question-text">Question text will appear here.</p>
+                        <div class="options-container">
+                            <label class="option"><input type="radio" name="current-question" value="option1"> Option 1</label>
+                            <label class="option"><input type="radio" name="current-question" value="option2"> Option 2</label>
+                            <label class="option"><input type="radio" name="current-question" value="option3"> Option 3</label>
+                            <label class="option"><input type="radio" name="current-question" value="option4"> Option 4</label>
+                        </div>
+                    </div>
+
+                    <div class="question-navigation-buttons">
+                        <button class="btn btn-secondary" id="prev-question-btn" disabled>Previous</button>
+                        <button class="btn btn-primary" id="next-question-btn">Next</button>
+                        <button class="btn btn-info" id="mark-review-btn">Mark for Review</button>
+                        <button class="btn btn-danger" id="submit-test-btn">Submit Test</button>
+                    </div>
+                </div>
+
+                <div class="navigation-panel glassmorphism">
+                    <h2>Question Palette</h2>
+                    <div id="question-palette-grid" class="question-palette-grid">
+                        <!-- Question numbers will be loaded here dynamically -->
+                        <button class="palette-btn answered">1</button>
+                        <button class="palette-btn current">2</button>
+                        <button class="palette-btn marked">3</button>
+                        <button class="palette-btn">4</button>
+                    </div>
+                    <div class="palette-legend">
+                        <span><span class="legend-box answered"></span> Answered</span>
+                        <span><span class="legend-box marked"></span> Marked for Review</span>
+                        <span><span class="legend-box current"></span> Current</span>
+                        <span><span class="legend-box not-visited"></span> Not Visited</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 AI Mock Test Generator. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/test-engine.js"></script> <!-- Specific script for test engine functionality -->
+</body>
+</html>
